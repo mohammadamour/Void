@@ -1,0 +1,40 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+subprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty('android')) {
+            // 1. Inject namespace if missing
+            if (project.android.namespace == null) {
+                // Avoid reserved Java keyword package segments like `void`.
+                project.android.namespace = "com.example.generated.${project.name.replace('-', '_')}"
+            }
+            
+            // 2. Strip 'package' from Manifest to satisfy AGP 8.0+
+            project.android.sourceSets.main.manifest.srcFile.with { manifestFile ->
+                if (manifestFile.exists()) {
+                    def content = manifestFile.text
+                    if (content.contains('package=')) {
+                        manifestFile.text = content.replaceAll(/package="[^"]*"/, '')
+                    }
+                }
+            }
+        }
+    }
+}
+
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
