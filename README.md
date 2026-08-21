@@ -6,6 +6,14 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 
 ---
 
+## 🎥 Demo
+
+<video src="Void%20Media/Void%20Demo.mp4" controls width="720"></video>
+
+
+
+---
+
 ## ✨ Features
 
 ### 📥 Daily Inbox (Todo List)
@@ -17,6 +25,9 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 - **Productivity Velocity**: Real-time comparison of progress vs. time-elapsed in a standard 9–5 workday
 - **Modal Entry**: FAB-triggered bottom-sheet for rapid-fire task entry with "stay-open" mode for batch adding
 
+<img src="Void%20Media/Daily%20Inbox.png" alt="Void Daily Inbox" width="320">
+<img src="Void%20Media/Daily%20Inbox%20View.png" alt="Void task entry view" width="320">
+
 ### 🗓️ Weekly Objectives
 - **5-Tier Priority System**: Critical (5), Essential (4), Important (3), Trivial (2), Optional (1) — with strict tier limits (1 Critical, 2 Essential, max 10 total)
 - **Manual Week Start**: The 7-day countdown begins when you create your first objective (no fixed calendar lock-in)
@@ -27,12 +38,18 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 - **Dual Progress Tracking**: Manual slider + sub-task-based effective progress, with a reality-sync floor so the slider never drops below sub-task completion
 - **Glassmorphism Cards**: Black cards with 5% white tint, 2px left-side color accent, priority pills, and "Why this matters" field per objective
 
+<img src="Void%20Media/Weekly%20Objectives.png" alt="Void Weekly Objectives" width="320">
+<img src="Void%20Media/Weekly%20Objective%20View.png" alt="Void weekly objective detail" width="320">
+<!-- <img src="Void%20Media/asedf.png" alt="Void edit objective view" width="320"> -->
+
 ### ⏲️ Focus Timer (Void Mode)
 - **Custom Duration Input**: Set exact sessions down to the second (H:M:S) or pick from presets
 - **Minimalist Ring UI**: High-performance `CustomPainter` circular ring that progressively disappears as time elapses
 - **State Persistence**: Timer state survives app restarts; auto-resumes if the app was killed while running
 - **Periodic Save**: Snapshots every 10s to prevent progress loss
 - **Void Mode**: Full-screen distraction-free view (tap for temp reveal, double-tap to exit)
+
+<img src="Void%20Media/Focus%20Timer.png" alt="Void Focus Timer" width="320">
 
 ### 🧭 Habit Tracker
 - **Challenge Periods**: User-defined cycles (10–45 days) with fixed start/end dates
@@ -43,6 +60,10 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 - **Habit Heatmap**: Period-wide grid visualization of completion
 - **Retroactive Logging**: Tap any day in the heatmap to check in on past dates
 - **Hard Delete**: Long-press a habit card → confirmation dialog → removes the habit + all associated logs atomically
+<video src="Void%20Media/Habit%20Tracker%20Demo.mp4" controls width="720"></video>
+
+<img src="Void%20Media/Habit%20Tracker.png" alt="Void Habit Tracker" width="320">
+<img src="Void%20Media/Habit%20View.png" alt="Void new habit view" width="320">
 
 ### 🧭 Navigation Shell
 - **Drawer Navigation**: 10 tabs wired up — Daily Inbox, Weekly Objectives, Focus Timer, Habit Tracker, Yearly Vision, Timeline, Tracking & Stats, Notes, Documentation, Settings
@@ -50,6 +71,8 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 - **OLED-Optimized System UI**: Transparent status bar, black nav bar, light icons across Android + Windows
 
 ---
+
+<img src="Void%20Media/Side%20Bar.png" alt="Void navigation sidebar" width="320">
 
 ## 🛠️ Tech Stack
 
