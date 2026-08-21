@@ -8,9 +8,11 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 
 ## 🎥 Demo
 
-<video src="Void%20Media/Void%20Demo.mp4" controls width="720"></video>
 
 
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/1e23a8fa-830a-4e32-8992-b134bbc0e597" width="280" autoplay loop muted playsinline></video>
+</div>
 
 ---
 
@@ -59,8 +61,13 @@ Void is a cross-platform Flutter productivity app that brings together daily tas
 - **Per-Habit Configuration**: Theme color hex, custom icon/emoji, weekly frequency target, note mode (off / optional / required)
 - **Habit Heatmap**: Period-wide grid visualization of completion
 - **Retroactive Logging**: Tap any day in the heatmap to check in on past dates
-- **Hard Delete**: Long-press a habit card → confirmation dialog → removes the habit + all associated logs atomically
-<video src="Void%20Media/Habit%20Tracker%20Demo.mp4" controls width="720"></video>
+
+
+
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/0822d07e-3ad9-4f0f-944e-2077151bab82" 
+    width="280" autoplay loop muted playsinline></video>
+</div>
 
 <img src="Void%20Media/Habit%20Tracker.png" alt="Void Habit Tracker" width="320">
 <img src="Void%20Media/Habit%20View.png" alt="Void new habit view" width="320">
